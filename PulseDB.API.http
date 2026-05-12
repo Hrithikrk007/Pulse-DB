@@ -1,0 +1,6 @@
+@PulseDB.API_HostAddress = http://localhost:5255
+
+GET {{PulseDB.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
